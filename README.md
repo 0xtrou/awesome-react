@@ -78,6 +78,7 @@ A collection of awesome things regarding the React ecosystem.
 - [headlessui](https://github.com/tailwindlabs/headlessui) - Completely unstyled, accessible UI components for React
 - [ruixen-ui](https://github.com/ruixenui/ruixen.com) - Modern, lightweight React component library with elegant design
 - [billingsdk](https://github.com/dodopayments/billingsdk) - Type-safe billing and subscription components built with TypeScript, Tailwind CSS and shadcn/ui
+- [cozy-ui](https://github.com/0xtrou/cozy-ui) - Chunky, toy-like 3D React components built on shadcn/ui and Radix, with five palettes and a Liquid Glass material
 
 #### React State Management and Data Fetching
 
